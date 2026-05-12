@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smart SMS Test Suite" verbose="1" parallel="none">
+
+  <listeners>
+    <listener class-name="com.sms.tests.listeners.ExtentReportListener"/>
+  </listeners>
+
+  <test name="Authentication Tests">
+    <classes>
+      <class name="com.sms.tests.LoginTest"/>
+    </classes>
+  </test>
+
+  <test name="Student Management Tests">
+    <classes>
+      <class name="com.sms.tests.StudentTest"/>
+    </classes>
+  </test>
+
+  <test name="Attendance Tests">
+    <classes>
+      <class name="com.sms.tests.AttendanceTest"/>
+    </classes>
+  </test>
+
+  <test name="Marks Tests">
+    <classes>
+      <class name="com.sms.tests.MarksTest"/>
+    </classes>
+  </test>
+
+  <test name="Fee Management Tests">
+    <classes>
+      <class name="com.sms.tests.FeeTest"/>
+    </classes>
+  </test>
+
+  <test name="Dashboard Tests">
+    <classes>
+      <class name="com.sms.tests.DashboardTest"/>
+    </classes>
+  </test>
+
+</suite>
